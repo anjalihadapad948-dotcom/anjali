@@ -1,0 +1,205 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Anjali Personal Biodata">
+<title>Anjali | Biodata</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #0b1020;
+    color: #f5f5f5;
+    line-height: 1.7;
+}
+
+header {
+    background: #111a30;
+    padding: 20px;
+    text-align: center;
+}
+
+header h2 {
+    color: #55d6be;
+}
+
+.container {
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 35px;
+    background: #151f38;
+    border: 1px solid #263653;
+    border-radius: 12px;
+}
+
+h1 {
+    color: #55d6be;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+h3 {
+    color: #55d6be;
+    margin: 25px 0 12px;
+    border-bottom: 1px solid #263653;
+    padding-bottom: 7px;
+}
+
+.details p {
+    padding: 9px;
+    border-bottom: 1px solid #263653;
+    color: #c4cadd;
+}
+
+strong {
+    color: #55d6be;
+}
+
+.buttons {
+    text-align: center;
+    margin-top: 30px;
+}
+
+.btn {
+    display: inline-block;
+    background: #55d6be;
+    color: #07111d;
+    padding: 10px 22px;
+    border-radius: 7px;
+    text-decoration: none;
+    font-weight: bold;
+    margin: 5px;
+}
+
+.btn:hover {
+    background: white;
+}
+
+.btn.secondary {
+    background: transparent;
+    color: #55d6be;
+    border: 1px solid #55d6be;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    color: #aaa;
+}
+
+@media print {
+    body {
+        background: white;
+        color: black;
+    }
+
+    header, footer, .buttons {
+        display: none;
+    }
+
+    .container {
+        background: white;
+        border: none;
+        margin: 0;
+    }
+
+    h1, h3, strong {
+        color: black;
+    }
+
+    .details p {
+        color: black;
+    }
+}
+
+@media (max-width: 600px) {
+    .container {
+        margin: 15px;
+        padding: 20px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h2>Anjali | My Biodata</h2>
+</header>
+
+<div class="container">
+
+    <h1>PERSONAL BIODATA</h1>
+
+    <div class="details">
+
+        <h3>Personal Information</h3>
+
+        <p><strong>Name:</strong> Anjali</p>
+        <p><strong>USN:</strong> 2MM24CS007</p>
+        <p><strong>College:</strong> MMEC, Belagavi</p>
+        <p><strong>Branch:</strong> Computer Science Engineering</p>
+
+        <h3>Contact Information</h3>
+
+        <p><strong>Email:</strong> anjalihadap948@gmail.com</p>
+        <p><strong>Mobile:</strong> 8904391738</p>
+
+        <h3>Educational Information</h3>
+
+        <p><strong>Course:</strong> Computer Science Engineering</p>
+        <p><strong>Institution:</strong> MMEC, Belagavi</p>
+
+        <h3>Technical Skills</h3>
+
+        <p>C Programming</p>
+        <p>Python Basics</p>
+        <p>HTML and CSS</p>
+        <p>JavaScript Basics</p>
+        <p>UNIX Basics</p>
+
+        <h3>Career Objective</h3>
+
+        <p>
+            To improve my technical knowledge, develop my programming skills
+            and build a successful career in the field of Computer Science.
+        </p>
+
+        <h3>Personal Strengths</h3>
+
+        <p>Quick Learner</p>
+        <p>Hardworking</p>
+        <p>Positive Attitude</p>
+        <p>Teamwork</p>
+
+        <h3>Declaration</h3>
+
+        <p>
+            I hereby declare that the information provided above
+            is true to the best of my knowledge.
+        </p>
+
+    </div>
+
+    <div class="buttons">
+        <a href="index.html" class="btn">Back to Home</a>
+        <a href="resume.html" class="btn secondary">View Resume</a>
+        <button class="btn" onclick="window.print()">Print Biodata</button>
+    </div>
+
+</div>
+
+<footer>
+    © 2026 Anjali | Personal Biodata
+</footer>
+
+</body>
+</html>
